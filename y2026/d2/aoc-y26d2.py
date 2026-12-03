@@ -13,9 +13,7 @@ def distance(program):
         cpos = c
     return res
 
-s = ""
-with open(f"y{y}/d{d}/input.txt", "r", encoding="utf8") as f:
-    for line in f: s += line
+with open(f"y{y}/d{d}/input.txt", "r", encoding="utf8") as f: s = f.read()
 s2 = "r"*s.count('r')+"v"*s.count('v')+"b"*s.count('b')+"g"*s.count('g')+"y"*s.count('y')+"o"*s.count('o')
 
 part1 = distance(s)
